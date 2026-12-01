@@ -1,0 +1,18 @@
+{
+    "users": {
+        "Von_Riecken": {
+            "proficiency": {
+                "german": "c1",
+                "french": "a1"
+            },
+            "current_language": "french",
+            "topics": [
+                "active_verbs"
+            ],
+            "current_question": {
+                "question": "Quel verbe signifie \"manger\" en anglais ?\na) Dormir \nb) Marcher \nc) Manger \nd) Jouer",
+                "answer": "c) Manger"
+            }
+        }
+    }
+}

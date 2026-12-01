@@ -1,0 +1,14 @@
+address topics format print in disc
+way to deal with 'and' or words that are written together (eg. definite articles) in topics
+better stop to blank inputs
+instructions/users manual
+saving the project to github
+tracking user attempts/accuracy/improvement
+
+load/save with python json object - avoid constant load_prefs - expensive
+  - create Class represting user
+    - each instance is a new user
+  - practice Classes for data persistance 
+software design patterns
+think more abstractly - use O.O.P. more (not procedural) - not just functions but with Classes etc.
+solid principles
