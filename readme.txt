@@ -20,7 +20,7 @@ Data Storage:
 Notes:
 - Written in Python.
 - User preferences are stored in JSON files.
-- User performance data is stored in CSV files for scalability and ease of analysis.
+- User performance data to be stored in CSV files for scalability and ease of analysis.
 
 How to Use:
 - Invite the bot to your Discord server.
@@ -42,4 +42,3 @@ This project is not yet licensed under John Riecken. The LICENSE file will show 
 Acknowledgements:
 OpenAI
 Discord
-
